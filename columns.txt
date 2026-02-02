@@ -1,4 +1,0 @@
-      'index',     'Order ID',   'Cust ID',     'Gender',       'Age',              'Age Group',   'Date',
-      'Month',     'Status',     'Channel',    'SKU',          'Category',         'Size',        'Qty',
-      'currency',  'Amount',     'ship-city',   'ship-state',   'ship-postal-code',
-      'B2B',
